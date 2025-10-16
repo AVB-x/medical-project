@@ -1,0 +1,531 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    overflow-x: hidden;
+    width: 100%;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 50px;
+    font-family: arial;
+
+}
+
+.nav ul li{
+    display: inline ;
+    list-style: none;
+}
+
+.nav ul li a{
+    text-decoration: none;
+    color: green;
+    font-size: larger;
+    padding: 20px;
+    text-align: center;
+}
+
+.nav ul li a:hover{
+    color: black;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 60px 20px 50px;
+    font-family: arial;
+}
+
+.header .imgtext{
+    display: flex;
+    font-size: large;
+}
+
+.header .client{
+    width: 50%;
+}
+
+.header .headertext .imgtext img{
+    width: 30px;
+}
+
+.header .headertext .imgtext p{
+    padding-top: 5px;
+}
+
+.header .headertext h1{
+    font-size: 70px;
+    font-family: arial;
+    padding: 10px 0 10px 0;
+}
+
+.header .headertext p{
+    line-height: 1.5;
+    padding-bottom: 10px;
+}
+
+.header .headertext .btn{
+    background-color: rgb(17, 89, 17);
+    color: white;
+    border: none;
+    padding: 10px;
+    align-items: center;
+}
+
+.header .headertext .btn a{
+    text-decoration: none;
+    color: white;
+    text-align: center;
+    font-size: medium;
+}
+
+.section{
+    background-color: rgb(17, 89, 17);
+    display: flex;
+    color: white;
+    padding: 20px;
+}
+.section1{
+    text-align: center;
+    padding: 30px;
+}
+
+.section1 h2{
+ font-size: 30px;
+ font-family: arial;
+}
+
+.section1 p{
+    line-height: 1.5;
+    font-size: large;
+    font-family: arial;
+}
+
+.main .maintext .btn{
+    background-color: rgb(17, 89, 17);
+    color: white;
+    border: none;
+    padding: 10px;
+    align-items: center;
+}
+
+.main .maintext .btn a{
+    text-decoration: none;
+    color: white;
+    text-align: center;
+    font-size: medium;
+}
+
+.main{
+    display: flex;
+    padding: 40px;
+    justify-content: space-between;
+}
+
+.main h1{
+    font-size: 70px;
+    padding: 10px 0 10px 0;
+    width: 50%;
+    letter-spacing: 5px;
+}
+
+.main .maintext p{
+    line-height: 2;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    font-size: large;
+} 
+
+.main .maintext{
+    padding: 10px 30px 10px 30px;
+
+}
+ 
+.article{
+    background-color: rgb(247, 247, 247);
+}
+.article1{
+    display: flex;
+    justify-content: center;
+}
+
+.article1 .articletext{
+    border: 1px solid black;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 5px;
+    width: 370px;
+    background-color: white;
+}
+.article1 .articletext a{
+    text-decoration: none;
+    color: black;
+}
+
+.article1 .articletext p{
+    padding-bottom: 20px;
+    letter-spacing: 1px;
+    line-height: 1.5;
+}
+
+.form{
+    display: flex;
+    justify-content: space-around;
+}
+
+.form .formtext .formhead{
+    justify-content: center;
+    display: block;
+    align-items: center;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.form .nurse{
+    width: 45%;
+    margin: 10px;
+}
+
+.form .formtext p{
+    padding-top: 40px;
+    padding-bottom: 20px;
+}
+
+.form .formtext input{
+    margin: 0px 10px 30px 30px;
+    padding: 10px 90px 20px 10px;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+.form .formtext textarea{
+    margin: 0px 10px 30px 30px;
+    padding: 10px 90px 20px 10px;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+.form .formtext .btn{
+    background-color: rgb(17, 89, 17);
+    color: white;
+    border: none;
+    padding: 10px;
+    align-items: center;
+    margin-bottom: 60px;
+    margin-left: 30px;
+}
+
+.form .formtext .btn a{
+    text-decoration: none;
+    color: white;
+    text-align: center;
+    font-size: medium;
+}
+
+.review{
+    background-color: rgb(17, 89, 17);
+}
+
+.review h2{
+    padding: 30px 10px 0 10px;
+}
+
+.review .text{
+    padding: 10px;
+    font-size: large;
+}
+
+.review .review1{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+.review .review1 .reviewcontact{
+    background-color: white;
+    margin: 10px;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.review .review1 .reviewcontact .reviewimage ul li{
+    list-style: none;
+    display: inline;
+}
+
+.review .review1 .reviewcontact .reviewimage{
+    display: flex;
+    justify-content: space-between;
+}
+
+.review .review1 .reviewcontact .reviewimage .passport{
+    width: 30%;
+}
+
+.review .review1 .reviewcontact{
+    line-height: 1.5;
+    font-size: large;
+}
+
+.info{
+    background-color: rgb(247, 247, 247);
+    padding: 20px;
+}
+
+.info .infoheader{
+    display: block;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.info .text{
+    font-size: large;
+    text-align: center;
+    padding: 10px;
+}
+
+.info .infobody{
+    display: flex;
+    justify-content: space-between;
+}
+
+.info .infobody .infodiv{
+    margin: 30px;
+    border: 1px solid black;
+    background-color: #fff;
+    width: 70%;
+    border-radius: 10px;
+}
+
+.info .infobody .infodiv .image{
+    width: 100%;
+    height: 40vh;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.info .infobody .infodiv .information{
+    padding: 20px 20px 40px 20px;
+}
+
+.info .infobody .infodiv .information .infosmalldiv{
+    display: flex;
+    justify-content: baseline;
+    align-items: baseline;
+    margin-bottom: 20px;
+}
+
+.info .infobody .infodiv .information .infosmalldiv h2{
+    color:  rgb(17, 89, 17);
+}
+
+.info .infobody .infodiv .information h1{
+    font-size: 38px;
+    padding-bottom: 20px;
+}
+
+.info .infobody .infodiv .information .informed{
+    line-height: 1.5;
+    font-size: large;
+}
+
+.info .infobody .infodiv .information a{
+    color:  rgb(17, 89, 17);
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.info .infobtn{
+    display: block;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.info .btn{
+    background-color: rgb(17, 89, 17);
+    color: white;
+    border: none;
+    padding: 10px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.info .btn a{
+    text-decoration: none;
+    color: white;
+    text-align: center;
+    font-size: medium;
+}
+
+.footer{
+    display: flex;
+    padding: 30px;
+    color: #fff;
+    background-color: rgb(17, 89, 17);
+}
+
+.footer .footeraddress{
+    width: 300px;
+    line-height: 3;
+    font-size: large;
+
+}
+
+.footer .footeraddress a{
+    text-decoration: none;
+    color: #fff;
+}
+
+.footer .footerlist a{
+    text-decoration: none;
+    color: #fff;
+}
+
+.footer .footerlist{
+    display: flex;
+}
+
+.footer .footerlist ul{
+    margin: 20px;
+    margin-top: 0px;
+}
+
+.footer .footerlist ul li{
+    list-style: none;
+    line-height: 3;
+    font-size: large;
+}
+
+@media only screen and (max-width:850px){
+    
+    .nav{
+        padding-left: 30px;
+    }
+
+    .nav ul li{
+        display: none ;
+    }
+
+    .header{
+        flex-direction: column;
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+
+    .header .headertext .imgtext p{
+        font-size: medium;
+    }
+
+    .header .headertext p{
+        font-size: large;
+        line-height: 2;
+    }
+
+    .header .headertext h1{
+    font-size: 60px;
+    font-family: arial;
+    padding: 10px 0 10px 0;
+    }
+
+    .header .client{
+    width: 100%;
+    }
+
+    .section{
+        flex-direction: column;
+    }
+
+    .main{
+        flex-direction: column;
+        padding-left: 10px;
+    }
+
+    .main h1{
+        font-size: 50px;
+        width: 100%;
+    }
+
+    .main .maintext{
+        padding: 10px;
+    }
+
+    .main .maintext p{
+        font-size: larger;
+        line-height: 2;
+    }
+
+    .article1{
+        flex-direction: column;
+    }
+
+    .article1 .articletext p{
+        font-size: large;
+        line-height: 2;
+    }
+
+    .article1 .articletext a{
+        font-size: large;
+    }
+
+    .form{
+        flex-direction: column;
+    }
+
+
+    .form .nurse{
+        width: 100%;
+        margin: 0;
+        padding: 10px;
+    }
+
+    .review .review1{
+        flex-direction: column;
+    }
+
+    .info{
+        padding: 0px;
+        padding-bottom: 30px;
+        width: 100%;
+    }
+
+    .info .infobody{
+        flex-direction: column;
+    }
+
+    .info .infoheader{
+        margin-top: 20px;
+    }
+
+    .info .infobody .infodiv{
+        margin: 10px;
+        width: 95%;
+    }
+
+    .info .infobody .infodiv .information{
+    padding: 20px 20px 40px 20px;
+    }
+
+    .footer{
+        flex-direction: column;
+    }
+
+    .footer .footeraddress{
+        text-align: center;
+        align-items: center;
+    }
+
+    .footer .footerlist{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer .footerlist ul{
+        margin-top: 20px;
+    }
+}
